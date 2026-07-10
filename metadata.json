@@ -1,0 +1,6 @@
+{
+  "name": "8-Directional 3D Sprite Game",
+  "description": "A 3D RPG environment featuring an 8-directional billboard sprite character, touch-friendly joystick, option configurations, and dynamic skill effects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
